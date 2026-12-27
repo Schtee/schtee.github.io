@@ -4,15 +4,19 @@ html {
 }
 
 body {
-	margin: 30px auto;
+	margin: 0.1em auto;
 	width: 100%;
 	padding: 0 48px;
 	max-width: 45rem;
-	font-family: "Iowan Old Style","Iowan","Georgia",serif;
-	line-height: 2;
+	font-family: "Gilda Display", "Iowan Old Style","Iowan","Georgia",serif;
+	line-height: 1.5;
 	background-color: #eeeeee;
 	color: #303030;
 	font-size: 0.6cm;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	margin: 0.15em 0;
 }
 
 .post .post-heading, .post .post-date {
@@ -34,6 +38,7 @@ body {
 
 .post p {
 	font-weight: 400;
+	margin: 0.4em 0;
 }
 
 a, a:visited, a:active, a:hover {
@@ -103,9 +108,11 @@ a:hover, a:active {
 .post:after {
 	content: "";
 	width: 50%;
-	border-top: 1px dotted #cccccc;
+	height: 1px;
+	/*border-top: 1px dotted #cccccc;*/
+	background: linear-gradient(to right, #cccccc00, #cccccc 20% 80%, #cccccc00);
 	display: block;
-	margin: 50px auto;
+	margin: 25px auto;
 }
 
 #me ul, #nav ul {
@@ -118,10 +125,18 @@ a:hover, a:active {
 	margin-right: 0.25em;
 }
 
+table {
+	line-height: normal;
+}
+
 tr:nth-child(even), th {
   background-color: #e0e0e0;
 }
 
 tr:nth-child(odd) {
   background-color: #e8e8e8;
+}
+
+td, th {
+	padding: 0.4em;
 }
